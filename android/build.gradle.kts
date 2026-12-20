@@ -39,6 +39,7 @@ android {
 
 dependencies {
     implementation(project(":core"))
+    implementation("com.badlogicgames.gdx:gdx:1.12.1")
     implementation("com.badlogicgames.gdx:gdx-backend-android:1.12.1")
     implementation("com.badlogicgames.gdx:gdx-platform:1.12.1:natives-armeabi-v7a")
     implementation("com.badlogicgames.gdx:gdx-platform:1.12.1:natives-arm64-v8a")

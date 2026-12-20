@@ -1,5 +1,6 @@
 plugins {
     id("org.jetbrains.kotlin.jvm")
+    `java-library`
 }
 
 java {
@@ -12,5 +13,5 @@ tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach 
 }
 
 dependencies {
-    implementation("com.badlogicgames.gdx:gdx:1.12.1")
+    api("com.badlogicgames.gdx:gdx:1.12.1")
 }
