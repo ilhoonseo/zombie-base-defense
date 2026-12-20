@@ -13,6 +13,7 @@ import com.badlogic.gdx.math.MathUtils
 import com.badlogic.gdx.math.Rectangle
 import com.badlogic.gdx.math.Vector2
 import com.badlogic.gdx.utils.viewport.FitViewport
+import kotlin.math.abs
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.sqrt
@@ -526,7 +527,7 @@ class GameScreen(private val game: ZombieBaseGame) : ScreenAdapter() {
         batch.color = Color.WHITE
 
         // Player with walk bob and facing flip.
-        val bob = if (joystickActive) MathUtils.abs(MathUtils.sin(walkTime * 10f)) * 3f else 0f
+        val bob = if (joystickActive) abs(MathUtils.sin(walkTime * 10f)) * 3f else 0f
         val pw = 46f
         val ph = 50f
         if (facingRight) {
