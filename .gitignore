@@ -8,3 +8,6 @@ captures/
 .cxx/
 *.apk
 *.aab
+
+# Extracted libGDX native libraries (generated at build time)
+android/libs/
